@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"C:/Users/neeli/OneDrive/Desktop/finlay/data/mlb/core/\"*.csv \"C:/Users/neeli/OneDrive/Desktop/finlay/data/mlb/contrib/\"*.csv)",
+      "Bash(du -sh /c/Users/neeli/OneDrive/Desktop/finlay/data/nfl/*)",
+      "Bash(ls C:/Users/neeli/OneDrive/Desktop/finlay/*.py C:/Users/neeli/OneDrive/Desktop/finlay/*.md C:/Users/neeli/OneDrive/Desktop/finlay/*.json)"
+    ]
+  }
+}
